@@ -313,6 +313,11 @@
     "hash": "896f3b066ac31a973e38638fcdb0526a",
     "hash2": ""
   },
+  "DrDecki/Aleph-One-Marathon-Trilogy-PsVita-@699472672@2026-11-01T20:43:14Z": {
+    "folder": "",
+    "hash": "3af01f5dcaaf50712070709ff1306445",
+    "hash2": ""
+  },
   "DrakonPL/JellyCar@18900626@2020-03-22T21:58:43Z": {
     "hash": "8c24cc83b5ebbd0fc9e9ed9d70591dd8",
     "hash2": ""
@@ -702,9 +707,19 @@
     "hash": "5bb2f5677694aaa96be976ac71a8d5da",
     "hash2": ""
   },
+  "MetalSyntax/Inotia3-vita@717519698@2026-11-06T15:01:09Z": {
+    "folder": "",
+    "hash": "13061e94f9ec7df630ca028d113fd7b4",
+    "hash2": ""
+  },
   "MetalSyntax/Zenonia2-psvita-port@487900028@2026-07-24T02:31:28Z": {
     "folder": "",
     "hash": "003ce80a0f50a58f038b909227cc34b7",
+    "hash2": ""
+  },
+  "MetalSyntax/Zenonia2-psvita-port@732121151@2026-11-10T16:28:17Z": {
+    "folder": "",
+    "hash": "1795f1891ae15daf202d5237c50ef105",
     "hash2": ""
   },
   "MetalSyntax/Zenonia4-psvita-port@514995464@2026-08-14T22:20:53Z": {
@@ -732,9 +747,19 @@
     "hash": "88cb99ca46573ca9c4f7726204c86a56",
     "hash2": ""
   },
+  "MetalSyntax/prince-of-persia-classic-psvita-port@709990182@2026-11-04T15:32:41Z": {
+    "folder": "",
+    "hash": "dd46ad9910a75913054a18d1f157bd4e",
+    "hash2": ""
+  },
   "MetalSyntax/zenonia3-psvita-port@487803784@2026-07-24T00:27:12Z": {
     "folder": "",
     "hash": "3181c46ffb8335a80f91f79b32337d28",
+    "hash2": ""
+  },
+  "MetalSyntax/zenonia3-psvita-port@715504227@2026-11-06T01:38:50Z": {
+    "folder": "",
+    "hash": "60dd0627e36ee215cc48b01128fc0f8f",
     "hash2": ""
   },
   "Mips96/Trogdor-Reburninated@422561493@2026-05-17T15:13:37Z": {
@@ -807,6 +832,11 @@
   },
   "NekoMimiOfficial/NekoDrome@355227448@2026-02-13T07:32:43Z": {
     "hash": "2aa7eb9702f868503f6d91ebbcb13682",
+    "hash2": ""
+  },
+  "NekoMimiOfficial/NekoDrome@708163164@2026-11-04T04:07:57Z": {
+    "folder": "",
+    "hash": "5e6bd056a40cabff3db58a5b61070000",
     "hash2": ""
   },
   "NeoLTK/VITAPluginsManager@2501523@2016-10-19T23:18:54Z": {
@@ -889,6 +919,11 @@
     "hash": "b64268b83a9b1b3cc2efc5714cd9c2cf",
     "hash2": ""
   },
+  "ONElua/AutoPlugin2@719289530@2026-11-07T02:05:38Z": {
+    "folder": "",
+    "hash": "b64268b83a9b1b3cc2efc5714cd9c2cf",
+    "hash2": ""
+  },
   "OmegaStator/msid-vita@507877985@2026-08-09T20:33:11Z": {
     "folder": "",
     "hash": "56846799465caa38df51ae4bd86faeda",
@@ -955,6 +990,11 @@
     "hash2": ""
   },
   "PatnosDD/Hollow-Knight-PsVita@221649597@2025-01-19T20:28:48Z": {
+    "hash": "397bc799e77d156823a05deef3824c57",
+    "hash2": ""
+  },
+  "PatnosDD/Hollow-Knight-PsVita@702820327@2026-11-02T18:55:45Z": {
+    "folder": "",
     "hash": "397bc799e77d156823a05deef3824c57",
     "hash2": ""
   },
@@ -1349,6 +1389,11 @@
   },
   "Rinnegatamante/soulcalibur_vita@211138706@2024-12-05T00:18:39Z": {
     "hash": "1109733b7f64d10a5bcb975bb35d8840",
+    "hash2": ""
+  },
+  "Rinnegatamante/soulcalibur_vita@724121423@2026-11-08T14:06:49Z": {
+    "folder": "",
+    "hash": "1dda1b109c62763091127e790c16d6f9",
     "hash2": ""
   },
   "Rinnegatamante/superfluous-vita@116220887@2023-07-09T12:44:12Z": {
@@ -1762,6 +1807,11 @@
   "WolffsRoom/DeltaruneVita@560504774@2026-09-13T03:53:37Z": {
     "folder": "",
     "hash": "3270e31da382eae8637d617f5043ffc5",
+    "hash2": ""
+  },
+  "WolffsRoom/DeltaruneVita@724952837@2026-11-08T19:24:08Z": {
+    "folder": "",
+    "hash": "595977b6391e6636f45532762d468da4",
     "hash2": ""
   },
   "WolffsRoom/FMVita@497512546@2026-08-01T03:49:16Z": {
@@ -15170,6 +15220,11 @@
     "hash": "f1b91fd9772cd0f4d9c6624a7890be94",
     "hash2": ""
   },
+  "dragonflylee/switchfin@732102445@2026-11-10T16:22:51Z": {
+    "folder": "",
+    "hash": "131b8aee96dd8f73f030325b23fa48cf",
+    "hash2": ""
+  },
   "einmueller/exult-vita@69248623@2022-06-22T11:51:36Z": {
     "hash": "c25da02f13ca52b7f2372a15d30eb6e6",
     "hash2": ""
@@ -15282,6 +15337,11 @@
     "hash": "6ba59d264965bf32651826511e41081b",
     "hash2": ""
   },
+  "frangarcj/ff5_vita@718943379@2026-11-06T23:33:42Z": {
+    "folder": "",
+    "hash": "cda86c935cf43afc97dc00fed75a40cf",
+    "hash2": ""
+  },
   "git-effl/supertux-vita@551404488@2026-09-08T22:04:18Z": {
     "folder": "",
     "hash": "b4e969e8a6202957f96f3ca497b116e6",
@@ -15388,6 +15448,11 @@
     "hash": "ea3255336e703b6e4b9f5eacea0f3cc7",
     "hash2": ""
   },
+  "ihhub/fheroes2@725141208@2026-11-08T20:43:34Z": {
+    "folder": "",
+    "hash": "952220395a124498fa05eb571bb513e8",
+    "hash2": ""
+  },
   "island-games/A-Super-Small-Shmup@50807228@2021-12-02T07:40:37Z": {
     "hash": "a9eea0cfc9900b823be8766cefda369d",
     "hash2": ""
@@ -15466,6 +15531,11 @@
   "isledecomp/isle-portable@652631138@2026-10-18T05:59:04Z": {
     "folder": "",
     "hash": "fe8556f43d846fae144bb00e8353eda0",
+    "hash2": ""
+  },
+  "isledecomp/isle-portable@724680180@2026-11-08T17:34:12Z": {
+    "folder": "",
+    "hash": "c466606c71cf83c4eaa6f1cae8cf0bc3",
     "hash2": ""
   },
   "iwannagooutside/thug-vita-port@616810372@2026-10-06T22:20:01Z": {
@@ -15597,6 +15667,11 @@
   "krappaU/pokerogue-vita@675194672@2026-10-25T14:02:04Z": {
     "folder": "",
     "hash": "057d525ed605d672ded8ff08278c7023",
+    "hash2": ""
+  },
+  "krappaU/pokerogue-vita@719223272@2026-11-07T01:36:28Z": {
+    "folder": "",
+    "hash": "2a84b7d01bc1bc00329acb966da5a142",
     "hash2": ""
   },
   "l0wigh/CatacombVita@110980396@2023-06-02T13:33:51Z": {
@@ -15925,6 +16000,11 @@
   "nzp-team/nzportable@695470006@2026-10-31T13:32:35Z": {
     "folder": "",
     "hash": "cb407536e78dc2d7dbd25baf66d1164d",
+    "hash2": ""
+  },
+  "nzp-team/nzportable@748569608@2026-11-14T19:40:23Z": {
+    "folder": "",
+    "hash": "1eafd47f0b8e42dba5e382efd1d9398a",
     "hash2": ""
   },
   "oestriot/GcToolKit@462947512@2026-07-01T07:21:09Z": {
@@ -16302,6 +16382,11 @@
   "unveroleone/vita-save-sync@598084880@2026-09-29T11:46:53Z": {
     "folder": "",
     "hash": "0a0b51c9a52b480ac386cddbdc8808c1",
+    "hash2": ""
+  },
+  "unveroleone/vita-save-sync@728539119@2026-11-09T18:39:53Z": {
+    "folder": "",
+    "hash": "090326be5159bcb78af960e56ca37edd",
     "hash2": ""
   },
   "usineur/SDLPoP-Vita@15454902@2019-10-13T15:15:19Z": {
