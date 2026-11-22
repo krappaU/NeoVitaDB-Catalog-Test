@@ -531,6 +531,11 @@
     "hash": "8ff5b439038d2c63814b59c77fa066b7",
     "hash2": ""
   },
+  "JoseTomasTocino/freegemas@763872002@2026-11-18T15:16:27Z": {
+    "folder": "",
+    "hash": "39df771754a7e4742332ac881493494f",
+    "hash2": ""
+  },
   "Jyotiraditya-Samal/Vitawave@383947567@2026-03-29T08:46:09Z": {
     "hash": "1e30505526d9e770aafcf62d99dd6bb3",
     "hash2": ""
@@ -1040,6 +1045,11 @@
   },
   "Rinnegatamante/2ship2harkinian@415516817@2026-05-08T19:45:50Z": {
     "hash": "5f6bfb992dfee365657390e54ed32f95",
+    "hash2": ""
+  },
+  "Rinnegatamante/2ship2harkinian@760374903@2026-11-17T19:39:00Z": {
+    "folder": "",
+    "hash": "6f1bc2b36c8f263b2fbbbf652a348209",
     "hash2": ""
   },
   "Rinnegatamante/32secs_vita@281508641@2025-08-11T18:18:49Z": {
@@ -15225,6 +15235,11 @@
     "hash": "131b8aee96dd8f73f030325b23fa48cf",
     "hash2": ""
   },
+  "dragonflylee/switchfin@776144475@2026-11-21T16:23:12Z": {
+    "folder": "",
+    "hash": "8e630de0a37144aed7e8cceff1e46343",
+    "hash2": ""
+  },
   "einmueller/exult-vita@69248623@2022-06-22T11:51:36Z": {
     "hash": "c25da02f13ca52b7f2372a15d30eb6e6",
     "hash2": ""
@@ -15536,6 +15551,11 @@
   "isledecomp/isle-portable@724680180@2026-11-08T17:34:12Z": {
     "folder": "",
     "hash": "c466606c71cf83c4eaa6f1cae8cf0bc3",
+    "hash2": ""
+  },
+  "isledecomp/isle-portable@756979739@2026-11-17T00:17:34Z": {
+    "folder": "",
+    "hash": "ac0d3e63eb730ba5e64522e271f0339e",
     "hash2": ""
   },
   "iwannagooutside/thug-vita-port@616810372@2026-10-06T22:20:01Z": {
@@ -16007,6 +16027,11 @@
     "hash": "1eafd47f0b8e42dba5e382efd1d9398a",
     "hash2": ""
   },
+  "nzp-team/nzportable@768415023@2026-11-19T16:30:46Z": {
+    "folder": "",
+    "hash": "0562aabd3773b91391bfc72b7eb6a82b",
+    "hash2": ""
+  },
   "oestriot/GcToolKit@462947512@2026-07-01T07:21:09Z": {
     "hash": "59d1ca63addc6800e0fdf0f463dcb7fd",
     "hash2": ""
@@ -16308,6 +16333,11 @@
     "hash": "ff9dfae8b4f6ac9ea8866ccae902f763",
     "hash2": ""
   },
+  "thcolin/gamepad-media-center-aggregator@767345623@2026-11-19T11:02:47Z": {
+    "folder": "",
+    "hash": "5f91e706e7f37bab4d1ce7aa33cc97ed",
+    "hash2": ""
+  },
   "theheroGAC/Digital-Clock-Vita@498660521@2026-08-02T06:58:03Z": {
     "hash": "5620c51477f780493f8c1b5a00c77d07",
     "hash2": ""
@@ -16335,6 +16365,11 @@
   "theheroGAC/PSV-Cleaner@591128910@2026-09-26T17:41:37Z": {
     "folder": "",
     "hash": "ed9abe87f7fa046d96f0ca96741842bb",
+    "hash2": ""
+  },
+  "theheroGAC/PSV-Cleaner@760211381@2026-11-17T18:45:06Z": {
+    "folder": "",
+    "hash": "709587399e17a32bd7102f256771aa89",
     "hash2": ""
   },
   "theheroGAC/SuperTux-PSVITA@470162407@2026-07-08T10:31:34Z": {
@@ -16569,6 +16604,11 @@
     "hash": "0afb9537c114dc3f60d35b5a8faec58f",
     "hash2": ""
   },
+  "xyzz/vita-moonlight@760124477@2026-11-17T18:17:24Z": {
+    "folder": "",
+    "hash": "081b89095162f314ab5e52a007429b7f",
+    "hash2": ""
+  },
   "yoyz/picoloop@3675271@2017-04-17T20:09:35Z": {
     "folder": "",
     "hash": "0d5c9559f4b93d08aaa597d83f8d5739",
@@ -16599,6 +16639,11 @@
   "zm2283145/goldenballoon-vita-port@571334303@2026-09-17T23:03:56Z": {
     "folder": "",
     "hash": "ae0633989c17f1cc7b58c2b45e28ed1c",
+    "hash2": ""
+  },
+  "zm2283145/goldenballoon-vita-port@761256812@2026-11-18T00:43:32Z": {
+    "folder": "",
+    "hash": "c0faa34cadc4380c7327efbc6e349ac1",
     "hash2": ""
   }
 }
