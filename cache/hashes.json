@@ -999,6 +999,11 @@
     "hash": "948c11f41468a4d34bc03012a854e8b5",
     "hash2": ""
   },
+  "OpenCloudGaming/OpenNOW-vita@880355455@2026-12-14T15:31:47Z": {
+    "folder": "",
+    "hash": "d79e315e2badf9fb356b42b64049d5cc",
+    "hash2": ""
+  },
   "OrbitalFlagStudio/VitaGamesReleases@115250226@2023-07-02T12:27:42Z": {
     "hash": "beb2c69fb99165f6cec69ccd677d96be",
     "hash2": "e0f07eeef260e0e010ac5cfd0dd902f7"
@@ -1166,6 +1171,11 @@
   "Rinnegatamante/DaedalusX64-vitaGL@633892255@2026-10-12T13:36:56Z": {
     "folder": "",
     "hash": "342c9991554f1a137ac1697958cd15ec",
+    "hash2": ""
+  },
+  "Rinnegatamante/DaedalusX64-vitaGL@884700338@2026-12-15T11:04:56Z": {
+    "folder": "",
+    "hash": "8a22f2d524972ba8fb8e0984e6ffb8f4",
     "hash2": ""
   },
   "Rinnegatamante/Death-Road-to-Canada-Lite@73062783@2022-07-29T10:47:37Z": {
@@ -1826,6 +1836,11 @@
   "TheXTech/TheXTech@653794805@2026-10-18T15:29:15Z": {
     "folder": "",
     "hash": "13d5d9cc48ca6eef9f762b12ffd5f6eb",
+    "hash2": ""
+  },
+  "TheXTech/TheXTech@875383055@2026-12-13T16:27:06Z": {
+    "folder": "",
+    "hash": "896fc0e9b10410c0a73d6531c34cafec",
     "hash2": ""
   },
   "VegettoSan/Halo2D_PsVita@182186106@2024-07-27T11:25:45Z": {
@@ -15300,6 +15315,11 @@
     "hash": "430ca9f7aa3398ecd4f8fee920a0a694",
     "hash2": ""
   },
+  "dragonflylee/switchfin@880665457@2026-12-14T16:44:40Z": {
+    "folder": "",
+    "hash": "1d11753ed327d6956857bd6ffc2fc3bc",
+    "hash2": ""
+  },
   "einmueller/exult-vita@69248623@2022-06-22T11:51:36Z": {
     "hash": "c25da02f13ca52b7f2372a15d30eb6e6",
     "hash2": ""
@@ -15420,6 +15440,11 @@
   "git-effl/supertux-vita@551404488@2026-09-08T22:04:18Z": {
     "folder": "",
     "hash": "b4e969e8a6202957f96f3ca497b116e6",
+    "hash2": ""
+  },
+  "git-effl/supertux-vita@906209115@2026-12-19T14:01:51Z": {
+    "folder": "",
+    "hash": "97ad23f67620a63b6c52f85d29cfcb6b",
     "hash2": ""
   },
   "gl00mm/Blasphemous_PSVITA@173217216@2024-06-11T20:46:22Z": {
@@ -15633,6 +15658,11 @@
     "hash": "d740ab433bffd3a0f92cf8d4a7f09f8f",
     "hash2": ""
   },
+  "isledecomp/isle-portable@909150435@2026-12-20T05:11:29Z": {
+    "folder": "",
+    "hash": "1cfaef530b0bda42b750ed5f57614af0",
+    "hash2": ""
+  },
   "iwannagooutside/thug-vita-port@616810372@2026-10-06T22:20:01Z": {
     "folder": "",
     "hash": "a08446aa9379aa39b5987888a03203c3",
@@ -15661,6 +15691,11 @@
     "hash": "6c151faf478c76dcd3743d6bd9faff17",
     "hash2": ""
   },
+  "jamsilva/emu4vita@876859211@2026-12-13T23:20:35Z": {
+    "folder": "",
+    "hash": "6e0a2a9d0daaeaa70f54577f5c967acb",
+    "hash2": ""
+  },
   "jimbob4000/Random-Vita-Game-Launcher@143020347@2023-12-30T09:54:57Z": {
     "hash": "1f674b186ea9646e5798bae4953891bc",
     "hash2": "cd9a1e211d72aee438dd3ec8f9a982d1"
@@ -15683,6 +15718,11 @@
     "folder": "",
     "hash": "113b9347279be34cb6b59b38b63dc98c",
     "hash2": "b7baf67cfcb6bae017c4983fd989841a"
+  },
+  "jimbob4000/RetroFlow-Launcher@881406388@2026-12-14T19:40:19Z": {
+    "folder": "",
+    "hash": "bf4fc8bf68f1135aef192cb90b149563",
+    "hash2": "a2ea40e46ce63e44467b5f45f7c9cc50"
   },
   "jitZpc/vita-activator@2232146@2016-08-30T23:28:39Z": {
     "hash": "ddc297eda90112a700d583794902d7e9",
@@ -15772,6 +15812,11 @@
   "krappaU/pokerogue-vita@719223272@2026-11-07T01:36:28Z": {
     "folder": "",
     "hash": "2a84b7d01bc1bc00329acb966da5a142",
+    "hash2": ""
+  },
+  "krappaU/pokerogue-vita@905983285@2026-12-19T12:55:32Z": {
+    "folder": "",
+    "hash": "9f1e6cc2460ce657a12ec79976d42c0e",
     "hash2": ""
   },
   "l0wigh/CatacombVita@110980396@2023-06-02T13:33:51Z": {
@@ -16133,6 +16178,11 @@
     "hash2": ""
   },
   "nzp-team/nzportable@872126351@2026-12-12T23:01:22Z": {
+    "folder": "",
+    "hash": "86c52e4d17d5587a692898e20da7dc12",
+    "hash2": ""
+  },
+  "nzp-team/nzportable@896125848@2026-12-17T14:08:47Z": {
     "folder": "",
     "hash": "86c52e4d17d5587a692898e20da7dc12",
     "hash2": ""
