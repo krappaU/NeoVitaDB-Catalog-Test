@@ -220,6 +220,11 @@
     "hash": "20790dfc499fea88932219cb37e41241",
     "hash2": "bd635f5a0d3638543a2de475f8c829a8"
   },
+  "Creckeryop/NOBORU@951544410@2026-12-27T10:07:11Z": {
+    "folder": "",
+    "hash": "685b3fe2dd63822f41a7457454838ac8",
+    "hash2": "ffefa3df5cb86855000e874fe3936996"
+  },
   "Creckeryop/PiCrest@58899518@2022-03-08T13:27:55Z": {
     "hash": "6f43f1da486da60bf2548f41cc0868ec",
     "hash2": "c7fc082c0efdf2850e17e5de8b41df5c"
@@ -316,6 +321,11 @@
   "DrDecki/Aleph-One-Marathon-Trilogy-PsVita-@699472672@2026-11-01T20:43:14Z": {
     "folder": "",
     "hash": "3af01f5dcaaf50712070709ff1306445",
+    "hash2": ""
+  },
+  "DrDecki/Aleph-One-Marathon-Trilogy-PsVita-@924641810@2026-12-22T23:53:25Z": {
+    "folder": "",
+    "hash": "b19d9d2d8350f78842e9fbf13f5901dc",
     "hash2": ""
   },
   "DrakonPL/JellyCar@18900626@2020-03-22T21:58:43Z": {
@@ -2011,6 +2021,11 @@
     "hash": "6e57bb0ee812af9267346ab4351227d3",
     "hash2": ""
   },
+  "bucanero/apollo-psp@915883429@2026-12-21T13:00:50Z": {
+    "folder": "APOLLO",
+    "hash": "9a6c146852007d124c4f20c965a17047",
+    "hash2": ""
+  },
   "bucanero/apollo-vita@404878572@2026-04-24T22:39:45Z": {
     "hash": "c20d508ddce6614355be7b68fb5ca9a8",
     "hash2": ""
@@ -2018,6 +2033,11 @@
   "bucanero/apollo-vita@648492772@2026-10-16T20:14:48Z": {
     "folder": "",
     "hash": "541e3930834e8dbad84ec6e06b5fcfeb",
+    "hash2": ""
+  },
+  "bucanero/apollo-vita@915833528@2026-12-21T12:47:47Z": {
+    "folder": "",
+    "hash": "37004f48506be7a2cf368cdc2f70a43f",
     "hash2": ""
   },
   "bucanero/pkgi-psp@154668757@2024-03-03T13:28:01Z": {
@@ -15553,6 +15573,11 @@
     "hash": "952220395a124498fa05eb571bb513e8",
     "hash2": ""
   },
+  "ihhub/fheroes2@946766510@2026-12-26T14:03:29Z": {
+    "folder": "",
+    "hash": "eb8d72587cdb1c01212fc4d915c3a8ea",
+    "hash2": ""
+  },
   "island-games/A-Super-Small-Shmup@50807228@2021-12-02T07:40:37Z": {
     "hash": "a9eea0cfc9900b823be8766cefda369d",
     "hash2": ""
@@ -15663,6 +15688,11 @@
     "hash": "1cfaef530b0bda42b750ed5f57614af0",
     "hash2": ""
   },
+  "isledecomp/isle-portable@949886053@2026-12-27T02:34:28Z": {
+    "folder": "",
+    "hash": "9915513a3099ed1c64f853367e2655b6",
+    "hash2": ""
+  },
   "iwannagooutside/thug-vita-port@616810372@2026-10-06T22:20:01Z": {
     "folder": "",
     "hash": "a08446aa9379aa39b5987888a03203c3",
@@ -15694,6 +15724,11 @@
   "jamsilva/emu4vita@876859211@2026-12-13T23:20:35Z": {
     "folder": "",
     "hash": "6e0a2a9d0daaeaa70f54577f5c967acb",
+    "hash2": ""
+  },
+  "jamsilva/emu4vita@911424165@2026-12-20T16:04:44Z": {
+    "folder": "",
+    "hash": "7f69b7e40783b9dedf9db60722f4878a",
     "hash2": ""
   },
   "jimbob4000/Random-Vita-Game-Launcher@143020347@2023-12-30T09:54:57Z": {
@@ -15817,6 +15852,11 @@
   "krappaU/pokerogue-vita@905983285@2026-12-19T12:55:32Z": {
     "folder": "",
     "hash": "9f1e6cc2460ce657a12ec79976d42c0e",
+    "hash2": ""
+  },
+  "krappaU/pokerogue-vita@946583902@2026-12-26T13:23:10Z": {
+    "folder": "",
+    "hash": "19c3dbf68606ef6c0437b241923fc733",
     "hash2": ""
   },
   "l0wigh/CatacombVita@110980396@2023-06-02T13:33:51Z": {
@@ -15945,6 +15985,11 @@
     "hash2": ""
   },
   "mgba-emu/mgba@235853600@2025-03-09T03:59:04Z": {
+    "folder": "",
+    "hash": "",
+    "hash2": ""
+  },
+  "mgba-emu/mgba@932324042@2026-12-24T04:29:14Z": {
     "folder": "",
     "hash": "",
     "hash2": ""
@@ -16185,6 +16230,11 @@
   "nzp-team/nzportable@896125848@2026-12-17T14:08:47Z": {
     "folder": "",
     "hash": "86c52e4d17d5587a692898e20da7dc12",
+    "hash2": ""
+  },
+  "nzp-team/nzportable@935055926@2026-12-24T14:46:50Z": {
+    "folder": "",
+    "hash": "7ba88053df103fad0fecd5eee6963759",
     "hash2": ""
   },
   "oestriot/GcToolKit@462947512@2026-07-01T07:21:09Z": {
@@ -16525,6 +16575,11 @@
   "theheroGAC/PSV-Cleaner@760211381@2026-11-17T18:45:06Z": {
     "folder": "",
     "hash": "709587399e17a32bd7102f256771aa89",
+    "hash2": ""
+  },
+  "theheroGAC/PSV-Cleaner@941917754@2026-12-25T17:44:55Z": {
+    "folder": "",
+    "hash": "fd37fd40f1bebe2684da65e6d1b477bf",
     "hash2": ""
   },
   "theheroGAC/SuperTux-PSVITA@470162407@2026-07-08T10:31:34Z": {
